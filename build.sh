@@ -1,7 +1,7 @@
 #!/bin/sh
 
 if [ ! -d ./.venv ]; then
-    python -m venv .venv
+    python3 -m venv .venv
     ./.venv/bin/pip install git+https://git.cute.engineering/keyb/buildkit
 fi
 
