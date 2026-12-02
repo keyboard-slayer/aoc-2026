@@ -1,0 +1,30 @@
+[target]
+name = "host"
+
+[tools.cc]
+cmd = "clang"
+
+[tools.cxx]
+cmd = "clang++"
+args = [
+    "-Wall",
+    "-Werror",
+    "-Wextra",
+    "-std=gnu++26",
+    "-ggdb"
+]
+
+[tools.ld]
+cmd = "clang++"
+args = [
+    "-fsanitize=undefined",
+    "-fsanitize=address",
+    "-lm"
+]
+
+[tools.ar]
+cmd = "ar"
+args = [
+    "rcs"
+]
+
