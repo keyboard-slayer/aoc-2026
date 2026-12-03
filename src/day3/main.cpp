@@ -1,6 +1,4 @@
-#include <fstream>
-#include <optional>
-#include <print>
+import std;
 
 using Cord = std::pair<std::size_t, std::size_t>;
 
@@ -99,7 +97,7 @@ int main([[gnu::unused]] int argc, const char* argv[]) {
     int solus1 = 0;
     int solus2 = 0;
 
-    for (char c = f.get(); c != EOF; c = f.get()) {
+    for (char c = f.get(); not f.eof(); c = f.get()) {
         if (c == '\n') {
             length = f.tellg();
             f.clear();
@@ -108,7 +106,7 @@ int main([[gnu::unused]] int argc, const char* argv[]) {
         }
     }
 
-    for (char c = f.get(); c != EOF; c = f.get()) {
+    for (char c = f.get(); not f.eof(); c = f.get()) {
         if (c == '#') {
             solus1 += findSquare(f, length);
         }
@@ -120,7 +118,7 @@ int main([[gnu::unused]] int argc, const char* argv[]) {
     f.clear();
     f.seekg(0);
 
-    for (char c = f.get(); c != EOF; c = f.get()) {
+    for (char c = f.get(); not f.eof(); c = f.get()) {
         if (c == '#') {
             solus2 += findSquare2(f, length, rows);
         }

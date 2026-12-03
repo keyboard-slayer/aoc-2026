@@ -1,9 +1,4 @@
-#include <algorithm>
-#include <fstream>
-#include <map>
-#include <print>
-#include <string>
-#include <vector>
+import std;
 
 static int part1(const std::map<int, int> n) {
     std::vector<std::pair<int, int>> v(n.begin(), n.end());

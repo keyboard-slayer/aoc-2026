@@ -1,7 +1,4 @@
-#include <algorithm>
-#include <fstream>
-#include <print>
-#include <vector>
+import std;
 
 static constexpr auto colors = {'r', 'o', 'y', 'g', 'b', 'v'};
 
