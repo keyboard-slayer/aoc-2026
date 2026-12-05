@@ -13,7 +13,6 @@ args = [
     "-std=gnu++26",
     "-fsanitize=undefined",
     "-fsanitize=address",
-    "-ggdb"
 ]
 
 [tools.ld]
