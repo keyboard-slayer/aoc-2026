@@ -1,2 +1,5 @@
 [project]
 name = "advent-of-code"
+requires = [
+    "z3"
+]
